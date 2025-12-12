@@ -1,0 +1,8 @@
+{
+    "ignore": [
+        "data/*"
+    ],
+    "execMap": {
+        "ts": "tsx"
+    }
+}

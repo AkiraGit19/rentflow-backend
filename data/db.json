@@ -1,0 +1,986 @@
+{
+  "system": {
+    "lastBillingPeriod": "2025-12"
+  },
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@rentflow.com",
+      "name": "Admin User",
+      "role": "admin",
+      "passwordHash": "$2b$10$FRvcU1jS1iG40C2CEbmulutnXAeqiZqjCY.cKVrzCzYV4RahxGpFu",
+      "avatar": "https://ui-avatars.com/api/?name=Admin+User"
+    },
+    {
+      "id": "ff5bfd1e-6244-4bdb-9097-3bc258669318",
+      "email": "alice@test.com",
+      "name": "Alice",
+      "role": "tenant",
+      "passwordHash": "$2b$10$6FVv.J3UnU/JvzTFhL0/PeoTsSjscnSoAzIFh5JaEc4A8TEw49wf6",
+      "avatar": "https://ui-avatars.com/api/?name=Alice"
+    },
+    {
+      "id": "a58edf35-0d79-4604-88e3-c6ea2f00b9a0",
+      "email": "bob@test.com",
+      "name": "Bob",
+      "role": "tenant",
+      "passwordHash": "$2b$10$vVpF8beYUQfyQDH7j5xlnu1bh3tuHcIW4LZ3Ki8ga7oMQIkefs5C.",
+      "avatar": "https://ui-avatars.com/api/?name=Bob"
+    },
+    {
+      "id": "671e89f0-138c-43ad-b0eb-109ac11b378b",
+      "email": "edical@rentflow.com",
+      "name": "Eduardo Calvo",
+      "role": "admin",
+      "passwordHash": "$2b$10$OPiUjzEJAV1GJ.ahShx.TedCVJWI/95exjrPvnoqtxDPtOfpf16Hm",
+      "avatar": "https://ui-avatars.com/api/?name=Eduardo%20Calvo"
+    }
+  ],
+  "properties": [
+    {
+      "id": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "ownerId": "1",
+      "name": "Sunset Apartments",
+      "address": "123 Sunset Blvd, Los Angeles, CA",
+      "type": "Apartment",
+      "units": 10,
+      "status": "Occupied",
+      "monthlyRevenue": 15000,
+      "tenantName": "John Doe",
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "ownerId": "1",
+      "name": "Ocean View Villa",
+      "address": "456 Ocean Dr, Miami, FL",
+      "type": "House",
+      "units": 1,
+      "status": "Occupied",
+      "monthlyRevenue": 5000,
+      "tenantName": "Tony Stark",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "ownerId": "1",
+      "name": "Downtown Loft",
+      "address": "789 Main St, New York, NY",
+      "type": "Apartment",
+      "units": 1,
+      "status": "Occupied",
+      "monthlyRevenue": 3500,
+      "tenantName": "Jane Smith",
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "ownerId": "1",
+      "name": "Suburban Home",
+      "address": "101 Pine Ln, Austin, TX",
+      "type": "Casa",
+      "units": 1,
+      "status": "Occupied",
+      "monthlyRevenue": 2000,
+      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&auto=format&fit=crop&q=60",
+      "tenantName": "Michael Scott"
+    },
+    {
+      "id": "d109d066-15cd-4ad3-9f8a-5626dbe3fc77",
+      "ownerId": "1",
+      "name": "Mountain Cabin",
+      "address": "202 Hilltop Rd, Denver, CO",
+      "type": "House",
+      "units": 1,
+      "status": "Vacant",
+      "monthlyRevenue": 2000,
+      "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "ad5739f3-2814-47cb-9f7f-1276fa2a1916",
+      "ownerId": "ff5bfd1e-6244-4bdb-9097-3bc258669318",
+      "name": "Alice Palace",
+      "address": "Wonderland",
+      "type": "House",
+      "units": 1,
+      "status": "Vacant",
+      "monthlyRevenue": 1000
+    },
+    {
+      "id": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "ownerId": "671e89f0-138c-43ad-b0eb-109ac11b378b",
+      "name": "Los quimicos 133",
+      "address": "Los quimicos 133 La Molina",
+      "type": "Departamento",
+      "monthlyRevenue": 2000,
+      "status": "Vacant",
+      "tenantName": "",
+      "units": 1
+    }
+  ],
+  "tenants": [
+    {
+      "id": 1,
+      "ownerId": "1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "555-0101",
+      "property": "Sunset Apartments",
+      "rentAmount": 15000,
+      "status": "current",
+      "contractEnd": "2025-12-31",
+      "balance": 0,
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "contractStart": "",
+      "lateFeePct": 5
+    },
+    {
+      "id": 2,
+      "ownerId": "1",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "555-0102",
+      "property": "Downtown Loft",
+      "rentAmount": 3500,
+      "status": "pending",
+      "contractEnd": "2025-06-30",
+      "daysOverdue": 5,
+      "lateFeePct": 5,
+      "balance": 3675,
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "contractStart": ""
+    },
+    {
+      "id": 4,
+      "ownerId": "1",
+      "name": "Sarah Williams",
+      "email": "sarah@example.com",
+      "phone": "555-0104",
+      "property": "Sunset Apartments",
+      "rentAmount": 15000,
+      "status": "pending",
+      "contractEnd": "2026-01-01",
+      "balance": 0,
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "contractStart": "",
+      "lateFeePct": 5
+    },
+    {
+      "id": 5,
+      "ownerId": "1",
+      "name": "Robert Brown",
+      "email": "robert@example.com",
+      "phone": "555-0105",
+      "property": "Sunset Apartments",
+      "rentAmount": 15000,
+      "status": "current",
+      "contractEnd": "2025-12-31",
+      "balance": 0,
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "contractStart": "",
+      "lateFeePct": 5
+    },
+    {
+      "id": 7,
+      "ownerId": "1",
+      "name": "Michael Scott",
+      "email": "michael@test.com",
+      "phone": "555-0199",
+      "property": "Suburban Home",
+      "rentAmount": 2000,
+      "status": "current",
+      "contractEnd": "2025-11-30",
+      "balance": 0,
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "contractStart": "2024-01-01",
+      "lateFeePct": 5
+    },
+    {
+      "id": 8,
+      "ownerId": "1",
+      "name": "Tony Stark",
+      "email": "tony@test.com",
+      "phone": "555-3000",
+      "property": "Ocean View Villa",
+      "rentAmount": 5000,
+      "status": "current",
+      "contractEnd": "2026-06-15",
+      "balance": 0,
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "contractStart": "2025-01-01",
+      "lateFeePct": 10
+    },
+    {
+      "name": "Rodrigo Castro",
+      "email": "rodri@rentflow.com",
+      "phone": "+51933373174",
+      "property": "Los quimicos 133",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "rentAmount": 2000,
+      "status": "pending",
+      "contractStart": "2025-12-12",
+      "contractEnd": "2026-12-11",
+      "lateFeePct": 5,
+      "id": 6,
+      "ownerId": "671e89f0-138c-43ad-b0eb-109ac11b378b"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "d55c895f-0abe-45d0-8ea8-7f7e194cd16c",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-12-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "c0d89b1f-4c76-48f2-a6f0-dc06d4d5c998",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-12-01",
+      "status": "overdue",
+      "type": "rent"
+    },
+    {
+      "id": "fefc8cd6-3557-48d2-9b79-0b83c761dcae",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-12-01",
+      "status": "pending",
+      "type": "rent"
+    },
+    {
+      "id": "317b6d15-01f8-4a5d-93f6-3d6f41ccf7fc",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-12-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "2767e5b5-805f-4c6d-9a2d-06358df0b4ad",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-12-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "c4172f81-bec1-45fc-8e96-7701316b9857",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-12-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "d3fce167-86b5-4037-90d3-6f47a3919c73",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-12-01",
+      "status": "pending",
+      "type": "rent"
+    },
+    {
+      "id": "54c2a85b-60a6-4c37-a0ac-98b4ebc22ebf",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-11-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "1e65f899-39ff-4d64-90d1-1534bb1d1d93",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-11-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "41a1a137-3712-493d-b5cf-045510159b27",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-11-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "7d6f5061-5a14-4f4b-8632-714be2a04b88",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-11-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "fc028ead-db6f-435d-b453-0dea2f580d9b",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-11-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "ae3cd044-ecf3-4413-ad50-2400399ccf71",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-11-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "39725ca4-1a89-4792-ba07-2853d9f5e32e",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-11-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "aa40527f-6736-4f5d-9d93-412a1f2cad38",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-10-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "8d14df35-bf8e-4714-b2bf-aa60ed09ccbf",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-10-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "8a837391-0eb9-4fd9-8383-6d66e22b5bf9",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-10-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "778eaaee-ab36-4680-8061-8df143205b95",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-10-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "07f9b72d-ce8d-4ca0-a98c-88cbc473b058",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-10-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "4541e897-ac76-4d79-bf50-734c3d352091",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-10-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "31b1b412-fd4f-41b4-800d-3626eb00b556",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-10-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "62870da6-ff9a-4e1c-936d-65b68402499f",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-09-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "36602442-168c-4adb-ac46-28470806d747",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-09-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "91ca0ad8-7382-47f2-bc47-6b108d50a7e0",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-09-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "fbb274a0-7a36-4d42-827b-0748d894ee55",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-09-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "29bde9f5-3521-4351-a25d-1e439542fed4",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-09-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "d29b296c-47c7-48c3-b323-592dc8dc6e09",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-09-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "e99fe124-8766-4e76-bbdc-0f487cba7da2",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-09-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "083c8862-66d4-4a52-90fe-9114bd1e5d03",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-08-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "2a975f43-bb04-46a6-b572-1db8a719246a",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-08-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "ad5b6d68-42f1-48f8-8cf6-9e74673aa6d2",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-08-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "7364fa9f-ec07-42bf-af4c-ac2a4bce14a4",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-08-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "c315cd7c-d45e-4275-a790-5eb7e02e651c",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-08-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "ae44810f-6b71-4b32-a6ef-a3abf08ac34b",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-08-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "1d736cb1-8110-4752-9d54-29012520c04c",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-08-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "f5bb9330-cdac-4952-a459-afc766ef976d",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-07-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "129b6aa2-d44c-4cf9-840c-b85b4f9d7a73",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-07-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "c1008b72-7e60-478a-a37b-1f275400eb49",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-07-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "7a1b4285-46c7-42c0-a529-36534586ff50",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-07-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "d110af59-3881-42af-8026-ab4a09a5b20a",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-07-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "2c6724e7-eb6c-4ae5-97c9-9582038b8749",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-07-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "e901ebfd-565d-4369-800d-8a8ab79be5f6",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-07-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "8877000e-f4d1-475b-84d8-075b050ca706",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-06-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "4d9f26d0-448e-47b2-a858-38dca371ae15",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-06-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "40a4f6ab-28d2-4ad2-8648-c38dc9e3a947",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-06-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "9aa3fe18-1948-4ddb-9ed9-ecc241abbd36",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-06-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "3c2eecd2-bc8c-4b27-8d8d-fea8cd51d477",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-06-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "aaf3b9c5-7b43-4f18-8975-0f30ec2ad701",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-06-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "e9a6f947-a019-4b6b-9f1a-4f3a56f7ac35",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-06-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "dc125c86-2c90-4773-84f3-bc645e72ae97",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-05-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "edb41c89-4b91-4635-90ac-7a5d46cbc2fa",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-05-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "d77bb7ac-3830-447e-822f-f8573b105859",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-05-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "5a43ac70-4b1e-4359-ad22-5e8c8b35f7af",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-05-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "39a3b6ad-aafb-422e-9ab8-7ec2e9d11229",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-05-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "dda9e161-70cf-4e36-b637-5139657443d5",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-05-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "11c13794-2aa7-4b17-9e38-85f34d76f946",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-05-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "3af7db9c-de91-4d91-92c5-14c743169552",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-04-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "3617286f-e61a-4b4a-b551-8629f09faaf4",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-04-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "ddb97493-2572-4686-a5a0-1f5473a129ad",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-04-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "92f77871-5700-4c3e-b95e-6bc92038f7cf",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-04-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "43df01dd-4b33-4212-909d-0950d341d98f",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-04-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "a94d1b75-8455-4f5d-94ea-aafe334a3229",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-04-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "2112aaaf-2ab3-4406-b36d-24f53742e62e",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-04-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "1e9ee5eb-31c9-4793-879d-a020249f126b",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-03-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "d31183b5-db03-440c-b737-bff60be54cd5",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-03-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "975d34e6-a9fa-45fa-852e-7dcd1d26c886",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-03-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "856bf5f8-14f0-41ec-98aa-8a1118e54dcf",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-03-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "a348b881-3a0b-4662-b9e0-3d43fe3d6bb8",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-03-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "ac6976c1-0af7-4017-a2d6-1f2dd6bc4680",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-03-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "0a5b4aa0-ede1-48ac-bb4c-864d30f47090",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-03-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "996a10ce-f441-4236-a779-6564a67af56f",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-02-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "da8d63c0-981b-4a5e-aa3c-69aae5222932",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-02-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "89fb0710-83eb-41ea-aae9-21ab0c089588",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-02-02",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "931c5907-66d6-4dee-8ef3-4a0c8cf16ea3",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-02-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "38501a20-b6d1-417a-b5ad-6aaad0557a47",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-02-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "2ab8d0db-6fdf-4c3a-bdf3-a32e49475e20",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-02-04",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "e7676386-c60a-41f6-8b22-17ac29738b07",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-02-06",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "c9755387-4f41-4926-89c8-31e9c59630c9",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 1,
+      "amount": 15000,
+      "date": "2025-01-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "e2995a39-4c7b-46cd-8571-3e2f03b6467e",
+      "propertyId": "53658e1a-771c-40bb-85f3-923855eed3e9",
+      "tenantId": 2,
+      "amount": 3500,
+      "date": "2025-01-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "0d3fcbbb-1806-492c-9a9c-71534e5fc729",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 4,
+      "amount": 15000,
+      "date": "2025-01-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "bf0999d7-f67b-41cc-97e6-89422d7678ef",
+      "propertyId": "215073c8-fbf5-405c-a52f-06b57ba642b5",
+      "tenantId": 5,
+      "amount": 15000,
+      "date": "2025-01-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "40f1be8a-f05e-4fcf-bb73-fa8e4b604358",
+      "propertyId": "4b96aa2a-d351-4550-ad6a-59576ba2b5bb",
+      "tenantId": 7,
+      "amount": 2000,
+      "date": "2025-01-03",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "23745902-22b5-4fd9-99cd-4e0c27128901",
+      "propertyId": "ed1bed2b-5591-402e-8090-1c9d025a9fbb",
+      "tenantId": 8,
+      "amount": 5000,
+      "date": "2025-01-05",
+      "status": "paid",
+      "type": "rent"
+    },
+    {
+      "id": "615e29c1-affd-443c-8631-032420a65826",
+      "propertyId": "dd2c8886-7a52-4f26-80a6-a3948d937d4e",
+      "tenantId": 6,
+      "amount": 2000,
+      "date": "2025-01-03",
+      "status": "paid",
+      "type": "rent"
+    }
+  ]
+}
